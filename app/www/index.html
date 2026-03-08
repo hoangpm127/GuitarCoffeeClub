@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#0f0f1a">
+    <title>Guitar Coffee Club</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="app" id="app">
+
+<!-- ========== SPLASH ========== -->
+<div class="screen active" id="screen-splash">
+    <div class="splash">
+        <div class="splash-particles" id="splashParticles"></div>
+        <div class="splash-strings"><div class="string s1"></div><div class="string s2"></div><div class="string s3"></div><div class="string s4"></div><div class="string s5"></div><div class="string s6"></div></div>
+        <div class="splash-center">
+            <div class="splash-logo-wrap">
+                <div class="splash-glow"></div>
+                <div class="splash-icon">
+                    <svg viewBox="0 0 80 80" fill="none">
+                        <circle cx="40" cy="40" r="36" stroke="url(#g1)" stroke-width="2" opacity="0.3"/>
+                        <path d="M40 16C40 16 28 24 28 36C28 44 32 50 36 52L36 60C36 62.2 37.8 64 40 64C42.2 64 44 62.2 44 60L44 52C48 50 52 44 52 36C52 24 40 16 40 16Z" fill="url(#g1)"/>
+                        <circle cx="40" cy="38" r="6" fill="#0f0f1a"/>
+                        <defs><linearGradient id="g1" x1="20" y1="16" x2="60" y2="64"><stop stop-color="#f59e0b"/><stop offset="1" stop-color="#ef4444"/></linearGradient></defs>
+                    </svg>
+                </div>
+            </div>
+            <h1 class="splash-title"><span class="splash-t1">Guitar</span><span class="splash-t2">Coffee Club</span></h1>
+            <p class="splash-tagline">Play · Connect · Grow</p>
+            <div class="splash-progress"><div class="splash-bar"><div class="splash-fill"></div></div></div>
+        </div>
+        <div class="splash-bottom"><p>by <strong>XGroup</strong></p></div>
+    </div>
+</div>
+
+<!-- ========== ONBOARDING ========== -->
+<div class="screen" id="screen-onboarding">
+    <div class="onboarding">
+        <div class="ob-slides" id="obSlides">
+            <div class="ob-slide active" data-slide="0">
+                <div class="ob-visual">
+                    <div class="ob-illustration">
+                        <div class="ob-circle c1"></div><div class="ob-circle c2"></div><div class="ob-circle c3"></div>
+                        <svg class="ob-guitar-svg" viewBox="0 0 200 200">
+                            <path d="M100 30L85 60L80 100C80 130 90 150 100 155C110 150 120 130 120 100L115 60L100 30Z" fill="url(#obg1)" opacity="0.9"/>
+                            <circle cx="100" cy="105" r="12" fill="none" stroke="#fff" stroke-width="1.5" opacity="0.5"/>
+                            <rect x="97" y="30" width="6" height="25" rx="3" fill="url(#obg1)"/>
+                            <defs><linearGradient id="obg1" x1="80" y1="30" x2="120" y2="155"><stop stop-color="#f59e0b"/><stop offset="1" stop-color="#f97316"/></linearGradient></defs>
+                        </svg>
+                        <div class="ob-note n1">&#9835;</div><div class="ob-note n2">&#9833;</div><div class="ob-note n3">&#9839;</div>
+                    </div>
+                </div>
+                <div class="ob-text">
+                    <h2>Chạm vào Guitar<br><span class="text-gradient">Mọi lúc, Mọi nơi</span></h2>
+                    <p>Mượn đàn miễn phí ngay tại quán cà phê yêu thích. Không cần mua — chỉ cần đam mê.</p>
+                </div>
+            </div>
+            <div class="ob-slide" data-slide="1">
+                <div class="ob-visual">
+                    <div class="ob-illustration">
+                        <div class="ob-circle c1"></div><div class="ob-circle c2"></div>
+                        <div class="ob-people">
+                            <div class="ob-person p1"><div class="ob-head"></div><div class="ob-body-shape"></div></div>
+                            <div class="ob-person p2"><div class="ob-head"></div><div class="ob-body-shape"></div></div>
+                            <div class="ob-person p3"><div class="ob-head"></div><div class="ob-body-shape"></div></div>
+                            <div class="ob-person p4"><div class="ob-head"></div><div class="ob-body-shape"></div></div>
+                        </div>
+                        <div class="ob-wave-lines"><div class="ob-wave w1"></div><div class="ob-wave w2"></div><div class="ob-wave w3"></div></div>
+                    </div>
+                </div>
+                <div class="ob-text">
+                    <h2>Cộng đồng Guitar<br><span class="text-gradient">Sôi động & Gắn kết</span></h2>
+                    <p>Jam session, workshop, kết nối mentor — tất cả tại quán cà phê gần bạn.</p>
+                </div>
+            </div>
+            <div class="ob-slide" data-slide="2">
+                <div class="ob-visual">
+                    <div class="ob-illustration">
+                        <div class="ob-circle c1"></div><div class="ob-circle c2"></div>
+                        <div class="ob-rocket">
+                            <svg viewBox="0 0 100 120" class="ob-rocket-svg">
+                                <path d="M50 10C50 10 30 30 30 65C30 80 38 95 50 100C62 95 70 80 70 65C70 30 50 10 50 10Z" fill="url(#rg1)"/>
+                                <path d="M30 65C30 65 20 75 22 90L35 80Z" fill="#f59e0b" opacity="0.6"/>
+                                <path d="M70 65C70 65 80 75 78 90L65 80Z" fill="#f59e0b" opacity="0.6"/>
+                                <defs><linearGradient id="rg1" x1="30" y1="10" x2="70" y2="100"><stop stop-color="#f59e0b"/><stop offset="1" stop-color="#ef4444"/></linearGradient></defs>
+                            </svg>
+                            <div class="ob-flame"></div>
+                        </div>
+                        <div class="ob-star st1">✦</div><div class="ob-star st2">✦</div><div class="ob-star st3">✦</div>
+                    </div>
+                </div>
+                <div class="ob-text">
+                    <h2>Thuê & Sở hữu<br><span class="text-gradient">Hành trình của bạn</span></h2>
+                    <p>Thuê đàn mang về với giá hợp lý. Tích điểm, nâng cấp, sở hữu cây đàn mơ ước!</p>
+                </div>
+            </div>
+        </div>
+        <div class="ob-footer">
+            <div class="ob-dots" id="obDots"><span class="ob-dot active"></span><span class="ob-dot"></span><span class="ob-dot"></span></div>
+            <button class="btn-main" id="btnObNext"><span>Tiếp tục</span><i class="fas fa-arrow-right"></i></button>
+            <button class="btn-ghost" id="btnObSkip">Bỏ qua</button>
+        </div>
+    </div>
+</div>
+
+<!-- ========== LOGIN ========== -->
+<div class="screen" id="screen-login">
+    <div class="login">
+        <div class="login-bg-shapes"><div class="shape sh1"></div><div class="shape sh2"></div><div class="shape sh3"></div></div>
+        <div class="login-content">
+            <div class="login-top">
+                <div class="login-icon">
+                    <svg viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="14" fill="url(#lg1)"/><path d="M24 12C24 12 17 17 17 25C17 30 19.5 33.5 22 34.5V38C22 39.1 22.9 40 24 40C25.1 40 26 39.1 26 38V34.5C28.5 33.5 31 30 31 25C31 17 24 12 24 12Z" fill="white"/><circle cx="24" cy="26" r="3.5" fill="url(#lg1)"/><defs><linearGradient id="lg1" x1="0" y1="0" x2="48" y2="48"><stop stop-color="#f59e0b"/><stop offset="1" stop-color="#ef4444"/></linearGradient></defs></svg>
+                </div>
+                <h1>Chào mừng trở lại!</h1>
+                <p>Đăng nhập để tiếp tục hành trình âm nhạc</p>
+            </div>
+            <div class="login-form">
+                <label class="field-label">Số điện thoại</label>
+                <div class="phone-field">
+                    <div class="phone-prefix"><span class="flag">🇻🇳</span><span>+84</span><i class="fas fa-chevron-down"></i></div>
+                    <input type="tel" id="phoneInput" placeholder="912 345 678" maxlength="12" inputmode="numeric">
+                </div>
+                <button class="btn-main btn-block" id="btnSendOTP"><span>Nhận mã OTP</span><div class="btn-shine"></div></button>
+                <div class="divider"><span>hoặc đăng nhập bằng</span></div>
+                <div class="social-btns">
+                    <button class="btn-social"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M19.6 10.23c0-.68-.06-1.36-.18-2.02H10v3.83h5.38a4.6 4.6 0 01-2 3.02v2.5h3.24c1.89-1.74 2.98-4.3 2.98-7.33z" fill="#4285F4"/><path d="M10 20c2.7 0 4.96-.9 6.62-2.44l-3.24-2.5c-.9.6-2.04.95-3.38.95-2.6 0-4.8-1.76-5.58-4.12H1.08v2.58A9.99 9.99 0 0010 20z" fill="#34A853"/><path d="M4.42 11.89A6.01 6.01 0 014.1 10c0-.66.12-1.3.32-1.89V5.53H1.08A9.99 9.99 0 000 10c0 1.61.39 3.14 1.08 4.47l3.34-2.58z" fill="#FBBC05"/><path d="M10 3.96c1.47 0 2.78.5 3.82 1.5l2.86-2.86C14.96.99 12.7 0 10 0A9.99 9.99 0 001.08 5.53l3.34 2.58C5.2 5.72 7.4 3.96 10 3.96z" fill="#EA4335"/></svg><span>Google</span></button>
+                    <button class="btn-social"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M20 10c0-5.523-4.477-10-10-10S0 4.477 0 10c0 4.991 3.657 9.128 8.438 9.879V12.89h-2.54V10h2.54V7.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V10h2.773l-.443 2.89h-2.33v6.989C16.343 19.129 20 14.99 20 10z" fill="#1877F2"/></svg><span>Facebook</span></button>
+                    <button class="btn-social"><svg width="20" height="20" viewBox="0 0 20 20"><rect width="20" height="20" rx="4" fill="#0068FF"/><text x="50%" y="55%" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="sans-serif" font-weight="bold" font-size="9">Z</text></svg><span>Zalo</span></button>
+                </div>
+            </div>
+            <p class="login-terms">Bằng việc tiếp tục, bạn đồng ý với <a href="#">Điều khoản</a> & <a href="#">Chính sách</a></p>
+        </div>
+    </div>
+</div>
+
+<!-- ========== OTP ========== -->
+<div class="screen" id="screen-otp">
+    <div class="screen-inner">
+        <div class="top-bar">
+            <button class="back-btn" data-back="screen-login"><i class="fas fa-arrow-left"></i></button>
+            <h3>Xác minh</h3><div class="bar-spacer"></div>
+        </div>
+        <div class="otp-content">
+            <div class="otp-hero">
+                <div class="otp-icon-wrap"><div class="otp-pulse"></div><div class="otp-icon"><i class="fas fa-shield-alt"></i></div></div>
+                <h2>Nhập mã xác minh</h2>
+                <p>Mã 6 số đã gửi đến <strong id="otpPhone">+84 912 345 678</strong></p>
+            </div>
+            <div class="otp-boxes" id="otpInputs">
+                <input type="text" maxlength="1" class="otp-box" data-index="0" inputmode="numeric">
+                <input type="text" maxlength="1" class="otp-box" data-index="1" inputmode="numeric">
+                <input type="text" maxlength="1" class="otp-box" data-index="2" inputmode="numeric">
+                <div class="otp-sep">–</div>
+                <input type="text" maxlength="1" class="otp-box" data-index="3" inputmode="numeric">
+                <input type="text" maxlength="1" class="otp-box" data-index="4" inputmode="numeric">
+                <input type="text" maxlength="1" class="otp-box" data-index="5" inputmode="numeric">
+            </div>
+            <button class="btn-main btn-block" id="btnVerifyOTP"><span>Xác nhận</span></button>
+            <div class="otp-timer"><p>Chưa nhận được mã?</p><button class="btn-link" id="btnResendOTP">Gửi lại <span class="countdown">(60s)</span></button></div>
+        </div>
+    </div>
+</div>
+
+<!-- ========== HOME (FIX: header nhỏ gọn hơn) ========== -->
+<div class="screen" id="screen-home">
+    <div class="home">
+        <div class="home-head">
+            <div class="home-head-bg"></div>
+            <div class="home-head-content">
+                <div class="hh-left">
+                    <p class="hh-greeting">Xin chào 👋</p>
+                    <h2 class="hh-name">Guitar Lover</h2>
+                </div>
+                <div class="hh-right">
+                    <button class="hh-btn" data-screen="screen-notifications"><i class="fas fa-bell"></i><span class="hh-badge">3</span></button>
+                    <div class="hh-avatar" data-screen="screen-profile">GL</div>
+                </div>
+            </div>
+        </div>
+        <div class="home-body">
+            <div class="search-pill" data-screen="screen-clubs">
+                <div class="sp-icon"><i class="fas fa-search"></i></div>
+                <div class="sp-text">Tìm quán, mentor, guitar...</div>
+                <div class="sp-filter"><i class="fas fa-sliders-h"></i></div>
+            </div>
+            <div class="quick-grid">
+                <div class="qg-item" data-screen="screen-clubs"><div class="qg-icon" style="--qg-color:#3b82f6;--qg-bg:rgba(59,130,246,0.12)"><i class="fas fa-compass"></i></div><span>Khám phá</span></div>
+                <div class="qg-item" data-screen="screen-checkin"><div class="qg-icon" style="--qg-color:#8b5cf6;--qg-bg:rgba(139,92,246,0.12)"><i class="fas fa-qrcode"></i></div><span>Check-in</span></div>
+                <div class="qg-item" data-screen="screen-rental"><div class="qg-icon" style="--qg-color:#f59e0b;--qg-bg:rgba(245,158,11,0.12)"><i class="fas fa-guitar"></i></div><span>Thuê đàn</span></div>
+                <div class="qg-item" data-screen="screen-courses"><div class="qg-icon" style="--qg-color:#10b981;--qg-bg:rgba(16,185,129,0.12)"><i class="fas fa-graduation-cap"></i></div><span>Khóa học</span></div>
+            </div>
+
+            <!-- Rental banner -->
+            <div class="rental-banner" data-screen="screen-my-rentals">
+                <div class="rb-glow"></div>
+                <div class="rb-content">
+                    <div class="rb-icon"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="3"/><circle cx="20" cy="20" r="18" fill="none" stroke="#4ade80" stroke-width="3" stroke-dasharray="113" stroke-dashoffset="40" stroke-linecap="round" transform="rotate(-90 20 20)"/><text x="20" y="22" text-anchor="middle" fill="white" font-size="10" font-weight="bold">65%</text></svg></div>
+                    <div class="rb-info"><div class="rb-label">Đang thuê</div><h4>Yamaha C40</h4><p>Còn 5 ngày · Trả trước 15/03</p></div>
+                    <div class="rb-arrow"><i class="fas fa-chevron-right"></i></div>
+                </div>
+            </div>
+
+            <!-- Quán gần bạn — FIX: thêm giờ mở cửa, số đàn rảnh/bận -->
+            <div class="home-section">
+                <div class="hs-head"><h3>Quán gần bạn</h3><button class="hs-more" data-screen="screen-clubs">Xem tất cả <i class="fas fa-arrow-right"></i></button></div>
+                <div class="club-scroll">
+                    <div class="club-card" data-screen="screen-club-detail">
+                        <div class="cc-img"><div class="cc-img-bg" style="--cc-hue:25"></div><div class="cc-badge open">Đang mở</div><button class="cc-fav"><i class="far fa-heart"></i></button></div>
+                        <div class="cc-body">
+                            <h4>The Coffee House</h4>
+                            <p class="cc-addr"><i class="fas fa-map-pin"></i> Xuân Thủy, Cầu Giấy · 0.8km</p>
+                            <p class="cc-hours"><i class="fas fa-clock"></i> 08:00 – 22:00</p>
+                            <div class="cc-guitar-status">
+                                <span class="gs-free"><i class="fas fa-circle"></i> 3 rảnh</span>
+                                <span class="gs-busy"><i class="fas fa-circle"></i> 2 bận</span>
+                                <span class="gs-rental"><i class="fas fa-circle"></i> 1 thuê</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="club-card" data-screen="screen-club-detail">
+                        <div class="cc-img"><div class="cc-img-bg" style="--cc-hue:200"></div><div class="cc-badge open">Đang mở</div><button class="cc-fav"><i class="far fa-heart"></i></button></div>
+                        <div class="cc-body">
+                            <h4>Highlands Coffee</h4>
+                            <p class="cc-addr"><i class="fas fa-map-pin"></i> Tây Sơn, Đống Đa · 1.2km</p>
+                            <p class="cc-hours"><i class="fas fa-clock"></i> 07:00 – 23:00</p>
+                            <div class="cc-guitar-status">
+                                <span class="gs-free"><i class="fas fa-circle"></i> 2 rảnh</span>
+                                <span class="gs-busy"><i class="fas fa-circle"></i> 1 bận</span>
+                                <span class="gs-rental"><i class="fas fa-circle"></i> 0 thuê</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="club-card" data-screen="screen-club-detail">
+                        <div class="cc-img"><div class="cc-img-bg" style="--cc-hue:350"></div><div class="cc-badge closed">Hết đàn</div><button class="cc-fav"><i class="fas fa-heart"></i></button></div>
+                        <div class="cc-body">
+                            <h4>Cộng Cà Phê</h4>
+                            <p class="cc-addr"><i class="fas fa-map-pin"></i> Hai Bà Trưng · 2.1km</p>
+                            <p class="cc-hours"><i class="fas fa-clock"></i> 07:30 – 22:30</p>
+                            <div class="cc-guitar-status">
+                                <span class="gs-free"><i class="fas fa-circle"></i> 0 rảnh</span>
+                                <span class="gs-busy"><i class="fas fa-circle"></i> 4 bận</span>
+                                <span class="gs-rental"><i class="fas fa-circle"></i> 2 thuê</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mentor nổi bật — FIX: thêm GPS trạng thái, ảnh -->
+            <div class="home-section">
+                <div class="hs-head"><h3>Mentor nổi bật</h3><button class="hs-more">Xem tất cả <i class="fas fa-arrow-right"></i></button></div>
+                <div class="mentor-scroll">
+                    <div class="mentor-card" data-screen="screen-mentor-detail">
+                        <div class="mc-avatar" style="--mc-hue:30"><img src="https://i.pravatar.cc/100?img=11" alt="Trần Anh"><div class="mc-online"></div></div>
+                        <h4>Trần Anh</h4><p class="mc-style">Fingerstyle</p>
+                        <div class="mc-location"><i class="fas fa-map-pin"></i> Coffee House</div>
+                        <div class="mc-rating"><i class="fas fa-star"></i> 4.9</div>
+                        <button class="mc-book">Tìm hiểu & Đặt lịch</button>
+                    </div>
+                    <div class="mentor-card" data-screen="screen-mentor-detail">
+                        <div class="mc-avatar" style="--mc-hue:200"><img src="https://i.pravatar.cc/100?img=33" alt="Lê Hùng"><div class="mc-online"></div></div>
+                        <h4>Lê Hùng</h4><p class="mc-style">Classical</p>
+                        <div class="mc-location"><i class="fas fa-map-pin"></i> Highlands</div>
+                        <div class="mc-rating"><i class="fas fa-star"></i> 4.8</div>
+                        <button class="mc-book">Tìm hiểu & Đặt lịch</button>
+                    </div>
+                    <div class="mentor-card" data-screen="screen-mentor-detail">
+                        <div class="mc-avatar" style="--mc-hue:320"><img src="https://i.pravatar.cc/100?img=44" alt="Phương Ly"></div>
+                        <h4>Phương Ly</h4><p class="mc-style">Acoustic</p>
+                        <div class="mc-location off"><i class="fas fa-circle"></i> Offline</div>
+                        <div class="mc-rating"><i class="fas fa-star"></i> 4.7</div>
+                        <button class="mc-book">Tìm hiểu & Đặt lịch</button>
+                    </div>
+                    <div class="mentor-card" data-screen="screen-mentor-detail">
+                        <div class="mc-avatar" style="--mc-hue:140"><img src="https://i.pravatar.cc/100?img=59" alt="Nam Khánh"><div class="mc-online"></div></div>
+                        <h4>Nam Khánh</h4><p class="mc-style">Pop/Rock</p>
+                        <div class="mc-location"><i class="fas fa-map-pin"></i> Cộng Cà Phê</div>
+                        <div class="mc-rating"><i class="fas fa-star"></i> 4.9</div>
+                        <button class="mc-book">Tìm hiểu & Đặt lịch</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sự kiện — FIX: thêm nút Đăng ký -->
+            <div class="home-section">
+                <div class="hs-head"><h3>Sự kiện sắp tới</h3></div>
+                <div class="event-card">
+                    <div class="ev-date"><span class="ev-d">15</span><span class="ev-m">Th3</span></div>
+                    <div class="ev-info"><h4>Jam Session Acoustic Night</h4><p><i class="fas fa-map-pin"></i> The Coffee House, Cầu Giấy</p><p><i class="fas fa-clock"></i> 19:00 – 21:00</p></div>
+                    <div class="ev-join"><button class="ev-btn ev-register"><i class="fas fa-plus"></i></button><span class="ev-label">Đăng ký</span></div>
+                </div>
+                <div class="event-card">
+                    <div class="ev-date"><span class="ev-d">22</span><span class="ev-m">Th3</span></div>
+                    <div class="ev-info"><h4>Workshop: Fingerstyle cơ bản</h4><p><i class="fas fa-map-pin"></i> Highlands, Đống Đa</p><p><i class="fas fa-clock"></i> 14:00 – 16:00</p></div>
+                    <div class="ev-join"><button class="ev-btn ev-register"><i class="fas fa-plus"></i></button><span class="ev-label">Đăng ký</span></div>
+                </div>
+            </div>
+            <div class="home-spacer"></div>
+        </div>
+    </div>
+    <nav class="bottom-nav" id="navHome">
+        <div class="nav-item active" data-screen="screen-home"><div class="nav-icon"><i class="fas fa-home"></i></div><span>Trang chủ</span><div class="nav-indicator"></div></div>
+        <div class="nav-item" data-screen="screen-clubs"><div class="nav-icon"><i class="fas fa-compass"></i></div><span>Khám phá</span><div class="nav-indicator"></div></div>
+        <div class="nav-item nav-center" data-screen="screen-checkin"><div class="nav-fab"><div class="nav-fab-bg"></div><i class="fas fa-qrcode"></i></div><span>Scan</span></div>
+        <div class="nav-item" data-screen="screen-rental"><div class="nav-icon"><i class="fas fa-guitar"></i></div><span>Thuê đàn</span><div class="nav-indicator"></div></div>
+        <div class="nav-item" data-screen="screen-profile"><div class="nav-icon"><i class="fas fa-user"></i></div><span>Cá nhân</span><div class="nav-indicator"></div></div>
+    </nav>
+</div>
+
+<!-- ========== CLUBS — FIX: thêm giờ mở cửa, trạng thái đàn ========== -->
+<div class="screen" id="screen-clubs">
+    <div class="screen-inner">
+        <div class="top-bar">
+            <button class="back-btn" data-back="screen-home"><i class="fas fa-arrow-left"></i></button>
+            <h3>Khám phá</h3>
+            <button class="bar-action" id="btnToggleMap"><i class="fas fa-map"></i></button>
+        </div>
+        <div class="clubs-content">
+            <!-- Bản đồ -->
+            <div class="map-area" id="mapContainer">
+                <div class="map-visual">
+                    <div class="map-grid-lines"></div>
+                    <div class="map-pin mp1"><div class="map-pin-dot"></div><div class="map-pin-ring"></div><div class="map-pin-label">Coffee House</div></div>
+                    <div class="map-pin mp2"><div class="map-pin-dot"></div><div class="map-pin-ring"></div><div class="map-pin-label">Highlands</div></div>
+                    <div class="map-pin mp3"><div class="map-pin-dot"></div><div class="map-pin-ring"></div><div class="map-pin-label">Cộng Cà Phê</div></div>
+                    <div class="map-user"><i class="fas fa-location-arrow"></i></div>
+                    <div class="map-label">Hà Nội · 3 điểm quán</div>
+                </div>
+            </div>
+            <div class="filter-scroll">
+                <button class="filter-pill active"><i class="fas fa-fire"></i> Tất cả</button>
+                <button class="filter-pill"><i class="fas fa-location-dot"></i> Gần nhất</button>
+                <button class="filter-pill"><i class="fas fa-door-open"></i> Đang mở</button>
+                <button class="filter-pill"><i class="fas fa-guitar"></i> Có đàn rảnh</button>
+                <button class="filter-pill"><i class="fas fa-chalkboard-teacher"></i> Có mentor</button>
+            </div>
+            <div class="clubs-list">
+                <div class="club-row" data-screen="screen-club-detail">
+                    <div class="cr-img" style="--cr-hue:25"><i class="fas fa-mug-hot"></i></div>
+                    <div class="cr-body">
+                        <div class="cr-top"><h4>The Coffee House - Xuân Thủy</h4><span class="cr-dist">0.8km</span></div>
+                        <p class="cr-addr"><i class="fas fa-map-pin"></i> 65 Xuân Thủy, Cầu Giấy</p>
+                        <p class="cr-time"><i class="fas fa-clock"></i> 08:00 – 22:00</p>
+                        <div class="cr-meta">
+                            <span class="cr-tag open"><i class="fas fa-circle"></i> Đang mở</span>
+                            <span class="cr-tag gs-free"><i class="fas fa-guitar"></i> 3 rảnh</span>
+                            <span class="cr-tag gs-busy">2 bận</span>
+                            <span class="cr-tag gs-rental">1 thuê</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="club-row" data-screen="screen-club-detail">
+                    <div class="cr-img" style="--cr-hue:200"><i class="fas fa-mug-hot"></i></div>
+                    <div class="cr-body">
+                        <div class="cr-top"><h4>Highlands Coffee - Tây Sơn</h4><span class="cr-dist">1.2km</span></div>
+                        <p class="cr-addr"><i class="fas fa-map-pin"></i> 86 Tây Sơn, Đống Đa</p>
+                        <p class="cr-time"><i class="fas fa-clock"></i> 07:00 – 23:00</p>
+                        <div class="cr-meta">
+                            <span class="cr-tag open"><i class="fas fa-circle"></i> Đang mở</span>
+                            <span class="cr-tag gs-free"><i class="fas fa-guitar"></i> 2 rảnh</span>
+                            <span class="cr-tag gs-busy">1 bận</span>
+                            <span class="cr-tag gs-rental">0 thuê</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="club-row" data-screen="screen-club-detail">
+                    <div class="cr-img" style="--cr-hue:350"><i class="fas fa-mug-hot"></i></div>
+                    <div class="cr-body">
+                        <div class="cr-top"><h4>Cộng Cà Phê - Bà Triệu</h4><span class="cr-dist">2.1km</span></div>
+                        <p class="cr-addr"><i class="fas fa-map-pin"></i> 152 Bà Triệu, Hai Bà Trưng</p>
+                        <p class="cr-time"><i class="fas fa-clock"></i> 07:30 – 22:30</p>
+                        <div class="cr-meta">
+                            <span class="cr-tag open"><i class="fas fa-circle"></i> Đang mở</span>
+                            <span class="cr-tag gs-free"><i class="fas fa-guitar"></i> 0 rảnh</span>
+                            <span class="cr-tag gs-busy">4 bận</span>
+                            <span class="cr-tag gs-rental">2 thuê</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <nav class="bottom-nav">
+        <div class="nav-item" data-screen="screen-home"><div class="nav-icon"><i class="fas fa-home"></i></div><span>Trang chủ</span><div class="nav-indicator"></div></div>
+        <div class="nav-item active" data-screen="screen-clubs"><div class="nav-icon"><i class="fas fa-compass"></i></div><span>Khám phá</span><div class="nav-indicator"></div></div>
+        <div class="nav-item nav-center" data-screen="screen-checkin"><div class="nav-fab"><div class="nav-fab-bg"></div><i class="fas fa-qrcode"></i></div><span>Scan</span></div>
+        <div class="nav-item" data-screen="screen-rental"><div class="nav-icon"><i class="fas fa-guitar"></i></div><span>Thuê đàn</span><div class="nav-indicator"></div></div>
+        <div class="nav-item" data-screen="screen-profile"><div class="nav-icon"><i class="fas fa-user"></i></div><span>Cá nhân</span><div class="nav-indicator"></div></div>
+    </nav>
+</div>
+
+<!-- ========== CLUB DETAIL — FIX: mentor profile + lịch trực, sự kiện đăng ký, trạng thái đàn ========== -->
+<div class="screen" id="screen-club-detail">
+    <div class="club-detail">
+        <div class="cd-hero"><div class="cd-hero-bg" style="--cd-hue:25"></div><div class="cd-hero-overlay"></div>
+            <div class="cd-hero-nav"><button class="cd-back" data-back="screen-clubs"><i class="fas fa-arrow-left"></i></button><button class="cd-fav"><i class="far fa-heart"></i></button></div>
+            <div class="cd-hero-info"><span class="cd-badge open">Đang mở</span><h2>The Coffee House</h2><p><i class="fas fa-map-pin"></i> 65 Xuân Thủy, Cầu Giấy, Hà Nội</p></div>
+        </div>
+        <div class="cd-body">
+            <div class="cd-stats">
+                <div class="cd-stat"><div class="cd-stat-num">3</div><div class="cd-stat-label">Rảnh</div></div>
+                <div class="cd-stat"><div class="cd-stat-num">2</div><div class="cd-stat-label">Bận</div></div>
+                <div class="cd-stat"><div class="cd-stat-num">1</div><div class="cd-stat-label">Cho thuê</div></div>
+                <div class="cd-stat"><div class="cd-stat-num">4.8</div><div class="cd-stat-label">Rating</div></div>
+            </div>
+            <div class="cd-info-row"><i class="fas fa-clock"></i><span>08:00 – 22:00 · Mở cửa hàng ngày</span></div>
+            <div class="cd-info-row"><i class="fas fa-phone"></i><span>0912 345 678</span></div>
+
+            <!-- Đàn có sẵn — hiện trạng thái rảnh/bận -->
+            <div class="cd-section"><h3><i class="fas fa-guitar"></i> Đàn có sẵn</h3>
+                <div class="inst-list">
+                    <div class="inst-item" data-guitar="GCC-001"><div class="inst-icon"><i class="fas fa-guitar"></i></div><div class="inst-info"><h4>Yamaha C40</h4><p>Classical · Tier A · #GCC-001</p></div><span class="inst-badge available">Rảnh</span></div>
+                    <div class="inst-item" data-guitar="GCC-002"><div class="inst-icon"><i class="fas fa-guitar"></i></div><div class="inst-info"><h4>Fender CD-60S</h4><p>Acoustic · Tier B · #GCC-002</p></div><span class="inst-badge available">Rảnh</span></div>
+                    <div class="inst-item" data-guitar="GCC-003"><div class="inst-icon"><i class="fas fa-guitar"></i></div><div class="inst-info"><h4>Taylor GS Mini</h4><p>Acoustic · Tier B · #GCC-003</p></div><span class="inst-badge in-use">Đang mượn</span></div>
+                    <div class="inst-item" data-guitar="GCC-004"><div class="inst-icon"><i class="fas fa-guitar"></i></div><div class="inst-info"><h4>Cordoba C5</h4><p>Classical · Tier A · #GCC-004</p></div><span class="inst-badge available">Rảnh</span></div>
+                    <div class="inst-item" data-guitar="GCC-005"><div class="inst-icon"><i class="fas fa-guitar"></i></div><div class="inst-info"><h4>Epiphone DR-100</h4><p>Acoustic · Tier B · #GCC-005</p></div><span class="inst-badge rented">Cho thuê</span></div>
+                </div>
+            </div>
+
+            <!-- Mentor — FIX: profile rõ hơn + lịch trực -->
+            <div class="cd-section"><h3><i class="fas fa-chalkboard-teacher"></i> Mentor tại đây</h3>
+                <div class="mentor-rows">
+                    <div class="mr-item" data-screen="screen-mentor-detail">
+                        <div class="mr-avatar" style="--mc-hue:30"><img src="https://i.pravatar.cc/100?img=11" alt="TA"></div>
+                        <div class="mr-info">
+                            <h4>Trần Anh</h4>
+                            <p>Fingerstyle · <i class="fas fa-star"></i> 4.9 · 5 năm KN</p>
+                            <div class="mr-schedule"><i class="fas fa-calendar-check"></i> Trực: T2, T4, T6 (14:00–20:00)</div>
+                            <div class="mr-gps"><i class="fas fa-map-pin"></i> <span class="gps-online">Đang ở quán</span></div>
+                        </div>
+                        <button class="mr-book">Tìm hiểu<br>& Đặt lịch</button>
+                    </div>
+                    <div class="mr-item" data-screen="screen-mentor-detail">
+                        <div class="mr-avatar" style="--mc-hue:200"><img src="https://i.pravatar.cc/100?img=33" alt="LH"></div>
+                        <div class="mr-info">
+                            <h4>Lê Hùng</h4>
+                            <p>Classical · <i class="fas fa-star"></i> 4.8 · 8 năm KN</p>
+                            <div class="mr-schedule"><i class="fas fa-calendar-check"></i> Trực: T3, T5, T7 (09:00–17:00)</div>
+                            <div class="mr-gps"><i class="fas fa-circle"></i> <span class="gps-offline">Không ở quán</span></div>
+                        </div>
+                        <button class="mr-book">Tìm hiểu<br>& Đặt lịch</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sự kiện — FIX: nút đăng ký -->
+            <div class="cd-section"><h3><i class="fas fa-calendar-alt"></i> Sự kiện tại quán</h3>
+                <div class="event-card compact">
+                    <div class="ev-date sm"><span class="ev-d">15</span><span class="ev-m">Th3</span></div>
+                    <div class="ev-info"><h4>Jam Session Acoustic Night</h4><p><i class="fas fa-clock"></i> 19:00 – 21:00 · <i class="fas fa-users"></i> 12 đăng ký</p></div>
+                    <div class="ev-join"><button class="ev-btn ev-register"><i class="fas fa-plus"></i></button><span class="ev-label">Đăng ký</span></div>
+                </div>
+            </div>
+            <div class="cd-spacer"></div>
+        </div>
+        <div class="cd-actions">
+            <button class="btn-outline-main" data-screen="screen-checkin"><i class="fas fa-qrcode"></i> Check-in</button>
+            <button class="btn-main" data-screen="screen-checkin"><i class="fas fa-hand-holding"></i> <span>Mượn đàn</span></button>
+        </div>
+    </div>
+</div>
+
+<!-- ========== MENTOR DETAIL — NEW: profile chi tiết + lịch trực ========== -->
+<div class="screen" id="screen-mentor-detail">
+    <div class="screen-inner">
+        <div class="top-bar"><button class="back-btn" data-back="screen-home"><i class="fas fa-arrow-left"></i></button><h3>Hồ sơ Mentor</h3><div class="bar-spacer"></div></div>
+        <div class="mentor-detail-content">
+            <div class="md-hero">
+                <div class="md-avatar"><img src="https://i.pravatar.cc/200?img=11" alt="Trần Anh"></div>
+                <h2>Trần Anh</h2>
+                <p class="md-style">Fingerstyle · Acoustic · Classical</p>
+                <div class="md-rating"><i class="fas fa-star"></i> 4.9 · 156 lượt đánh giá · 5 năm KN</div>
+                <div class="md-gps-status online"><i class="fas fa-map-pin"></i> Đang ở The Coffee House - Xuân Thủy</div>
+            </div>
+            <div class="md-bio">
+                <h4>Giới thiệu</h4>
+                <p>Xin chào! Mình là Trần Anh, guitarist chuyên Fingerstyle với 5 năm kinh nghiệm biểu diễn và 3 năm giảng dạy. Mình yêu thích việc chia sẻ đam mê guitar và giúp mọi người chơi tốt hơn mỗi ngày.</p>
+            </div>
+            <div class="md-schedule-section">
+                <h4><i class="fas fa-calendar-alt"></i> Lịch trực tại quán</h4>
+                <div class="md-schedule-grid">
+                    <div class="sch-day active"><span class="sch-name">T2</span><span class="sch-time">14–20h</span></div>
+                    <div class="sch-day"><span class="sch-name">T3</span><span class="sch-time">—</span></div>
+                    <div class="sch-day active"><span class="sch-name">T4</span><span class="sch-time">14–20h</span></div>
+                    <div class="sch-day"><span class="sch-name">T5</span><span class="sch-time">—</span></div>
+                    <div class="sch-day active"><span class="sch-name">T6</span><span class="sch-time">14–20h</span></div>
+                    <div class="sch-day"><span class="sch-name">T7</span><span class="sch-time">—</span></div>
+                    <div class="sch-day"><span class="sch-name">CN</span><span class="sch-time">—</span></div>
+                </div>
+            </div>
+            <div class="md-stats-row">
+                <div class="md-st"><div class="md-st-num">328</div><div class="md-st-label">Buổi dạy</div></div>
+                <div class="md-st"><div class="md-st-num">89</div><div class="md-st-label">Học viên</div></div>
+                <div class="md-st"><div class="md-st-num">4.9</div><div class="md-st-label">Đánh giá</div></div>
+            </div>
+            <button class="btn-main btn-block" id="btnBookMentor"><i class="fas fa-calendar-plus"></i> <span>Đặt lịch với Trần Anh</span></button>
+            <p class="md-note"><i class="fas fa-info-circle"></i> Không giới hạn số người đặt cùng thời điểm. Chỉ cần mentor đang trực tại quán.</p>
+        </div>
+    </div>
+</div>
+
+<!-- ========== CHECK-IN — FIX: quét QR trên đàn → mượn cây đàn cụ thể ========== -->
+<div class="screen" id="screen-checkin">
+    <div class="screen-inner">
+        <div class="top-bar"><button class="back-btn" data-back="screen-home"><i class="fas fa-arrow-left"></i></button><h3>Check-in & Mượn đàn</h3><div class="bar-spacer"></div></div>
+        <div class="checkin-content">
+            <!-- Bước 1: Quét QR quán -->
+            <div id="checkinStep1">
+                <div class="qr-area">
+                    <div class="qr-frame"><div class="qr-corner tl"></div><div class="qr-corner tr"></div><div class="qr-corner bl"></div><div class="qr-corner br"></div><div class="qr-scan-line"></div><div class="qr-center-icon"><i class="fas fa-qrcode"></i></div></div>
+                </div>
+                <h3 class="checkin-title">Bước 1: Quét QR tại quán</h3>
+                <p class="checkin-desc">Quét mã QR trên bàn hoặc quầy để check-in</p>
+                <button class="btn-main" id="btnSimCheckin"><i class="fas fa-bolt"></i> <span>Mô phỏng Check-in</span></button>
+            </div>
+
+            <!-- Bước 2: Quét QR đàn → mượn cây cụ thể -->
+            <div id="checkinStep2" style="display:none;">
+                <div class="checkin-ok-icon"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="38" fill="none" stroke="#4ade80" stroke-width="3"/><path d="M24 40L35 51L56 30" fill="none" stroke="#4ade80" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <h3 class="checkin-ok-title text-green">Check-in thành công!</h3>
+                <p class="checkin-ok-loc">The Coffee House - Xuân Thủy</p>
+                <p class="checkin-ok-time">14:32 · 08/03/2026</p>
+
+                <div class="borrow-section">
+                    <h4><i class="fas fa-guitar"></i> Mượn đàn tại chỗ</h4>
+                    <p class="borrow-hint">Quét mã QR trên cây đàn để mượn</p>
+                    <div class="qr-area qr-small">
+                        <div class="qr-frame"><div class="qr-corner tl"></div><div class="qr-corner tr"></div><div class="qr-corner bl"></div><div class="qr-corner br"></div><div class="qr-scan-line"></div><div class="qr-center-icon"><i class="fas fa-guitar"></i></div></div>
+                    </div>
+                    <button class="btn-main btn-block" id="btnScanGuitar"><i class="fas fa-qrcode"></i> <span>Mô phỏng quét đàn</span></button>
+                </div>
+            </div>
+
+            <!-- Bước 3: Xác nhận mượn đàn -->
+            <div id="checkinStep3" style="display:none;">
+                <div class="borrow-confirm-card">
+                    <div class="bc-guitar-icon"><i class="fas fa-guitar"></i></div>
+                    <h3>Yamaha C40</h3>
+                    <p>Classical · Tier A · #GCC-001</p>
+                    <div class="info-card compact">
+                        <div class="ic-row"><span>Điểm quán</span><strong>Coffee House - Xuân Thủy</strong></div>
+                        <div class="ic-row"><span>Thời gian</span><strong>Tối đa 2 giờ</strong></div>
+                        <div class="ic-row"><span>Chi phí</span><strong class="text-green">Miễn phí ✓</strong></div>
+                    </div>
+                    <div class="borrow-warn"><i class="fas fa-info-circle"></i> Số đàn rảnh tại quán sẽ giảm từ 3 → 2 khi bạn mượn. GPS sẽ tự trả đàn khi bạn rời quán.</div>
+                    <button class="btn-main btn-block" id="btnConfirmBorrow"><i class="fas fa-check-circle"></i> <span>Xác nhận mượn đàn</span></button>
+                </div>
+            </div>
+
+            <!-- Bước 4: Đang mượn — có nút TRẢ ĐÀN -->
+            <div id="checkinStep4" style="display:none;">
+                <div class="active-borrow-card">
+                    <div class="ab-header"><i class="fas fa-guitar"></i> Đang mượn</div>
+                    <h3>Yamaha C40</h3>
+                    <p>#GCC-001 · The Coffee House - Xuân Thủy</p>
+                    <div class="ab-timer"><i class="fas fa-clock"></i> Đã mượn: <span id="borrowTimer">00:00</span> / 2:00:00</div>
+                    <div class="ab-gps"><i class="fas fa-map-marker-alt"></i> GPS: Đang ở trong phạm vi quán <span class="gps-ok">✓</span></div>
+                    <button class="btn-main btn-block" id="btnReturnGuitar"><i class="fas fa-undo"></i> <span>Trả đàn</span></button>
+                    <p class="ab-note"><i class="fas fa-info-circle"></i> Đàn sẽ tự trả khi bạn rời xa quán (GPS).</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <nav class="bottom-nav">
+        <div class="nav-item" data-screen="screen-home"><div class="nav-icon"><i class="fas fa-home"></i></div><span>Trang chủ</span><div class="nav-indicator"></div></div>
+        <div class="nav-item" data-screen="screen-clubs"><div class="nav-icon"><i class="fas fa-compass"></i></div><span>Khám phá</span><div class="nav-indicator"></div></div>
+        <div class="nav-item nav-center active" data-screen="screen-checkin"><div class="nav-fab"><div class="nav-fab-bg"></div><i class="fas fa-qrcode"></i></div><span>Scan</span></div>
+        <div class="nav-item" data-screen="screen-rental"><div class="nav-icon"><i class="fas fa-guitar"></i></div><span>Thuê đàn</span><div class="nav-indicator"></div></div>
+        <div class="nav-item" data-screen="screen-profile"><div class="nav-icon"><i class="fas fa-user"></i></div><span>Cá nhân</span><div class="nav-indicator"></div></div>
+    </nav>
+</div>
+
+<!-- ========== RENTAL — FIX: ảnh thật, giá "đ", tiền cọc ========== -->
+<div class="screen" id="screen-rental">
+    <div class="screen-inner">
+        <div class="top-bar"><button class="back-btn" data-back="screen-home"><i class="fas fa-arrow-left"></i></button><h3>Thuê đàn mang về</h3><div class="bar-spacer"></div></div>
+        <div class="rental-content">
+            <div class="filter-scroll"><button class="filter-pill active">Tất cả</button><button class="filter-pill">Tier A</button><button class="filter-pill">Tier B</button><button class="filter-pill">Tier C</button></div>
+            <div class="rental-grid">
+                <div class="rental-card" data-screen="screen-rental-detail">
+                    <div class="rc-img"><img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=400&h=300&fit=crop" alt="Yamaha C40"><span class="rc-tier">A</span></div>
+                    <div class="rc-body"><h4>Yamaha C40</h4><p>Classical</p><div class="rc-price"><span class="rc-amount">500.000đ</span>/tháng</div><div class="rc-deposit">Cọc: 2.000.000đ</div></div>
+                </div>
+                <div class="rental-card" data-screen="screen-rental-detail">
+                    <div class="rc-img"><img src="https://images.unsplash.com/photo-1550985616-10810253b84d?w=400&h=300&fit=crop" alt="Fender CD-60S"><span class="rc-tier">B</span></div>
+                    <div class="rc-body"><h4>Fender CD-60S</h4><p>Acoustic</p><div class="rc-price"><span class="rc-amount">800.000đ</span>/tháng</div><div class="rc-deposit">Cọc: 3.000.000đ</div></div>
+                </div>
+                <div class="rental-card" data-screen="screen-rental-detail">
+                    <div class="rc-img"><img src="https://images.unsplash.com/photo-1525201548942-d8732f6617a0?w=400&h=300&fit=crop" alt="Taylor GS Mini"><span class="rc-tier">B</span></div>
+                    <div class="rc-body"><h4>Taylor GS Mini</h4><p>Acoustic</p><div class="rc-price"><span class="rc-amount">1.200.000đ</span>/tháng</div><div class="rc-deposit">Cọc: 5.000.000đ</div></div>
+                </div>
+                <div class="rental-card" data-screen="screen-rental-detail">
+                    <div class="rc-img"><img src="https://images.unsplash.com/photo-1558098329-a11cff621064?w=400&h=300&fit=crop" alt="Martin D-28"><span class="rc-tier">C</span></div>
+                    <div class="rc-body"><h4>Martin D-28</h4><p>Acoustic</p><div class="rc-price"><span class="rc-amount">2.500.000đ</span>/tháng</div><div class="rc-deposit">Cọc: 15.000.000đ</div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <nav class="bottom-nav">
+        <div class="nav-item" data-screen="screen-home"><div class="nav-icon"><i class="fas fa-home"></i></div><span>Trang chủ</span><div class="nav-indicator"></div></div>
+        <div class="nav-item" data-screen="screen-clubs"><div class="nav-icon"><i class="fas fa-compass"></i></div><span>Khám phá</span><div class="nav-indicator"></div></div>
+        <div class="nav-item nav-center" data-screen="screen-checkin"><div class="nav-fab"><div class="nav-fab-bg"></div><i class="fas fa-qrcode"></i></div><span>Scan</span></div>
+        <div class="nav-item active" data-screen="screen-rental"><div class="nav-icon"><i class="fas fa-guitar"></i></div><span>Thuê đàn</span><div class="nav-indicator"></div></div>
+        <div class="nav-item" data-screen="screen-profile"><div class="nav-icon"><i class="fas fa-user"></i></div><span>Cá nhân</span><div class="nav-indicator"></div></div>
+    </nav>
+</div>
+
+<!-- ========== RENTAL DETAIL — FIX: ảnh gallery, 1/2/3 tháng, cọc, giá "đ" ========== -->
+<div class="screen" id="screen-rental-detail">
+    <div class="screen-inner">
+        <div class="top-bar"><button class="back-btn" data-back="screen-rental"><i class="fas fa-arrow-left"></i></button><h3>Chi tiết đàn</h3><div class="bar-spacer"></div></div>
+        <div class="checkout-content">
+            <!-- Ảnh chính + gallery nhỏ -->
+            <div class="rd-gallery">
+                <div class="rd-main-img" id="rdMainImg"><img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=600&h=400&fit=crop" alt="Yamaha C40"></div>
+                <div class="rd-thumbs">
+                    <div class="rd-thumb active" data-img="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=600&h=400&fit=crop"><img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=100&h=80&fit=crop" alt=""></div>
+                    <div class="rd-thumb" data-img="https://images.unsplash.com/photo-1550985616-10810253b84d?w=600&h=400&fit=crop"><img src="https://images.unsplash.com/photo-1550985616-10810253b84d?w=100&h=80&fit=crop" alt=""></div>
+                    <div class="rd-thumb" data-img="https://images.unsplash.com/photo-1525201548942-d8732f6617a0?w=600&h=400&fit=crop"><img src="https://images.unsplash.com/photo-1525201548942-d8732f6617a0?w=100&h=80&fit=crop" alt=""></div>
+                    <div class="rd-thumb" data-img="https://images.unsplash.com/photo-1516924962500-2b4b3b99ea02?w=600&h=400&fit=crop"><img src="https://images.unsplash.com/photo-1516924962500-2b4b3b99ea02?w=100&h=80&fit=crop" alt=""></div>
+                </div>
+            </div>
+            <div class="co-hero"><h2>Yamaha C40</h2><p>Classical Guitar · Tier A</p></div>
+
+            <!-- Thời gian: 1/2/3 tháng -->
+            <div class="co-section"><h4>Thời gian thuê</h4>
+                <div class="dur-options">
+                    <button class="dur-opt active" data-months="1" data-price="500000">1 tháng</button>
+                    <button class="dur-opt" data-months="2" data-price="950000">2 tháng</button>
+                    <button class="dur-opt" data-months="3" data-price="1350000">3 tháng</button>
+                </div>
+            </div>
+
+            <div class="co-section"><h4>Điểm nhận đàn</h4>
+                <div class="pickup-row"><div class="pickup-icon"><i class="fas fa-map-marker-alt"></i></div><div class="pickup-info"><strong>The Coffee House - Xuân Thủy</strong><p>65 Xuân Thủy, Cầu Giấy</p></div><i class="fas fa-chevron-right pickup-arrow"></i></div>
+            </div>
+
+            <div class="co-summary"><h4>Chi tiết thanh toán</h4>
+                <div class="sum-row"><span>Phí thuê (<span id="sumDuration">1 tháng</span>)</span><span id="sumRent">500.000đ</span></div>
+                <div class="sum-row"><span>Tiền cọc đàn</span><span>2.000.000đ</span></div>
+                <div class="sum-row total"><span>Tổng cộng</span><span id="sumTotal">2.500.000đ</span></div>
+            </div>
+
+            <div class="co-note"><i class="fas fa-shield-alt"></i><p>Cọc hoàn trả khi trả đàn đúng hạn và đàn không hư hại. Hợp đồng thuê lưu trong tài khoản cá nhân.</p></div>
+            <button class="btn-main btn-block" id="btnCheckout"><i class="fas fa-lock"></i> <span>Thanh toán <span id="btnTotalText">2.500.000đ</span></span></button>
+        </div>
+    </div>
+</div>
+
+<!-- ========== MY RENTALS — FIX: Gia hạn chi tiết, Trả đàn cảnh báo ========== -->
+<div class="screen" id="screen-my-rentals">
+    <div class="screen-inner">
+        <div class="top-bar"><button class="back-btn" data-back="screen-profile"><i class="fas fa-arrow-left"></i></button><h3>Đàn của tôi</h3><div class="bar-spacer"></div></div>
+        <div class="myrent-content">
+            <div class="tab-bar"><button class="tab-btn active">Đang thuê</button><button class="tab-btn">Lịch sử</button></div>
+            <div class="myrent-card">
+                <div class="myrc-top"><div class="myrc-icon"><i class="fas fa-guitar"></i></div><div class="myrc-info"><h4>Yamaha C40</h4><p>#GCC-R-001</p></div><span class="myrc-status active">Đang thuê</span></div>
+                <div class="myrc-details">
+                    <div class="myrc-row"><i class="fas fa-calendar-alt"></i> 01/03 – 01/04/2026 (1 tháng)</div>
+                    <div class="myrc-row"><i class="fas fa-map-pin"></i> The Coffee House - Xuân Thủy</div>
+                    <div class="myrc-row"><i class="fas fa-coins"></i> Cọc: 2.000.000đ</div>
+                    <div class="myrc-row"><i class="fas fa-file-contract"></i> Hợp đồng: HD-2026-001</div>
+                </div>
+                <div class="myrc-progress"><div class="myrc-pbar"><div class="myrc-pfill" style="width:25%"></div></div><div class="myrc-plabel"><span>Còn 24 ngày</span><span>01/04/2026</span></div></div>
+                <div class="myrc-actions">
+                    <button class="btn-outline-main btn-sm" id="btnExtendRental"><i class="fas fa-calendar-plus"></i> Gia hạn</button>
+                    <button class="btn-main btn-sm" id="btnReturnRental"><i class="fas fa-undo"></i> <span>Trả đàn</span></button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ========== GIA HẠN — NEW: chi tiết giá theo ngày ========== -->
+<div class="screen" id="screen-extend">
+    <div class="screen-inner">
+        <div class="top-bar"><button class="back-btn" data-back="screen-my-rentals"><i class="fas fa-arrow-left"></i></button><h3>Gia hạn thuê đàn</h3><div class="bar-spacer"></div></div>
+        <div class="extend-content">
+            <div class="ext-guitar"><i class="fas fa-guitar"></i><h3>Yamaha C40</h3><p>#GCC-R-001</p></div>
+            <div class="ext-current"><span>Hạn hiện tại:</span><strong>01/04/2026</strong></div>
+            <div class="ext-slider-section">
+                <h4>Chọn số ngày gia hạn</h4>
+                <input type="range" id="extendSlider" min="7" max="90" value="30" class="ext-slider">
+                <div class="ext-slider-labels"><span>7 ngày</span><span>30</span><span>60</span><span>90 ngày</span></div>
+                <div class="ext-result">
+                    <div class="ext-days"><span id="extDays">30</span> ngày</div>
+                    <div class="ext-new-date">Hạn mới: <strong id="extNewDate">01/05/2026</strong></div>
+                    <div class="ext-price">Phí gia hạn: <strong id="extPrice" class="text-gradient">500.000đ</strong></div>
+                    <p class="ext-calc"><i class="fas fa-calculator"></i> ~16.667đ/ngày</p>
+                </div>
+            </div>
+            <button class="btn-main btn-block" id="btnConfirmExtend"><i class="fas fa-check-circle"></i> <span>Xác nhận gia hạn</span></button>
+        </div>
+    </div>
+</div>
+
+<!-- ========== TRẢ ĐÀN — NEW: cảnh báo mất phí ========== -->
+<div class="screen" id="screen-return-rental">
+    <div class="screen-inner">
+        <div class="top-bar"><button class="back-btn" data-back="screen-my-rentals"><i class="fas fa-arrow-left"></i></button><h3>Trả đàn</h3><div class="bar-spacer"></div></div>
+        <div class="return-content">
+            <div class="ret-guitar"><i class="fas fa-guitar"></i><h3>Yamaha C40</h3><p>#GCC-R-001</p></div>
+            <div class="info-card">
+                <div class="ic-row"><span>Ngày bắt đầu</span><strong>01/03/2026</strong></div>
+                <div class="ic-row"><span>Ngày hết hạn</span><strong>01/04/2026</strong></div>
+                <div class="ic-row"><span>Ngày trả thực tế</span><strong>08/03/2026 (Hôm nay)</strong></div>
+                <div class="ic-row"><span>Đã thuê</span><strong>7 / 30 ngày</strong></div>
+            </div>
+            <div class="ret-warning">
+                <div class="ret-warn-icon"><i class="fas fa-exclamation-triangle"></i></div>
+                <h4>Lưu ý trả trước hạn</h4>
+                <p>Bạn đang trả đàn trước hạn <strong>23 ngày</strong>. Phí thuê đã thanh toán <strong>500.000đ</strong> sẽ <strong class="text-red">không được hoàn lại</strong>.</p>
+                <p>Tiền cọc <strong>2.000.000đ</strong> sẽ được hoàn trả nếu đàn không hư hại.</p>
+            </div>
+            <div class="ret-location">
+                <h4><i class="fas fa-map-pin"></i> Điểm trả đàn</h4>
+                <p>The Coffee House - 65 Xuân Thủy, Cầu Giấy</p>
+            </div>
+            <button class="btn-main btn-block" id="btnConfirmReturn"><i class="fas fa-check"></i> <span>Xác nhận trả đàn</span></button>
+        </div>
+    </div>
+</div>
+
+<!-- ========== KHÓA HỌC — NEW ========== -->
+<div class="screen" id="screen-courses">
+    <div class="screen-inner">
+        <div class="top-bar"><button class="back-btn" data-back="screen-home"><i class="fas fa-arrow-left"></i></button><h3>Khóa học</h3><div class="bar-spacer"></div></div>
+        <div class="courses-content">
+            <div class="course-card">
+                <div class="crs-img"><img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=400&h=200&fit=crop" alt=""><span class="crs-level">Beginner</span></div>
+                <div class="crs-body"><h4>Guitar cơ bản cho người mới</h4><p>12 buổi · Mentor: Trần Anh</p><div class="crs-meta"><span><i class="fas fa-users"></i> 24 học viên</span><span><i class="fas fa-star"></i> 4.9</span></div><div class="crs-price"><span class="crs-amount">1.500.000đ</span> / khóa</div></div>
+            </div>
+            <div class="course-card">
+                <div class="crs-img"><img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?w=400&h=200&fit=crop" alt=""><span class="crs-level mid">Intermediate</span></div>
+                <div class="crs-body"><h4>Fingerstyle từ A-Z</h4><p>16 buổi · Mentor: Trần Anh</p><div class="crs-meta"><span><i class="fas fa-users"></i> 18 học viên</span><span><i class="fas fa-star"></i> 4.8</span></div><div class="crs-price"><span class="crs-amount">2.500.000đ</span> / khóa</div></div>
+            </div>
+            <div class="course-card">
+                <div class="crs-img"><img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400&h=200&fit=crop" alt=""><span class="crs-level adv">Advanced</span></div>
+                <div class="crs-body"><h4>Classical Guitar nâng cao</h4><p>20 buổi · Mentor: Lê Hùng</p><div class="crs-meta"><span><i class="fas fa-users"></i> 8 học viên</span><span><i class="fas fa-star"></i> 5.0</span></div><div class="crs-price"><span class="crs-amount">4.000.000đ</span> / khóa</div></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ========== MỤC TIÊU CỦA TÔI — NEW ========== -->
+<div class="screen" id="screen-goals">
+    <div class="screen-inner">
+        <div class="top-bar"><button class="back-btn" data-back="screen-profile"><i class="fas fa-arrow-left"></i></button><h3>Mục tiêu của tôi</h3><div class="bar-spacer"></div></div>
+        <div class="goals-content">
+            <div class="goal-hero">
+                <i class="fas fa-bullseye"></i>
+                <h3>Đặt mục tiêu học Guitar</h3>
+                <p>AI sẽ tìm mentor phù hợp nhất trong toàn hệ thống</p>
+            </div>
+            <div class="goal-card active-goal">
+                <div class="goal-head"><span class="goal-tag">Đang thực hiện</span><span class="goal-progress">45%</span></div>
+                <h4>Chơi được Fingerstyle cơ bản</h4>
+                <p>Mục tiêu: Có thể chơi 3 bài fingerstyle trong 3 tháng</p>
+                <div class="goal-bar"><div class="goal-fill" style="width:45%"></div></div>
+                <div class="goal-mentor"><img src="https://i.pravatar.cc/30?img=11" alt=""><span>AI gợi ý: Trần Anh (Fingerstyle · 4.9⭐)</span></div>
+            </div>
+            <div class="goal-card">
+                <div class="goal-head"><span class="goal-tag planned">Dự kiến</span></div>
+                <h4>Sở hữu đàn riêng</h4>
+                <p>Tích điểm đủ để mua đàn Taylor GS Mini qua chương trình</p>
+            </div>
+            <button class="btn-main btn-block" id="btnAddGoal"><i class="fas fa-plus"></i> <span>Thêm mục tiêu mới</span></button>
+        </div>
+    </div>
+</div>
+
+<!-- ========== LỊCH SỬ ĐẦU TƯ — NEW ========== -->
+<div class="screen" id="screen-spending">
+    <div class="screen-inner">
+        <div class="top-bar"><button class="back-btn" data-back="screen-profile"><i class="fas fa-arrow-left"></i></button><h3>Đầu tư cho bản thân</h3><div class="bar-spacer"></div></div>
+        <div class="spending-content">
+            <div class="spend-total">
+                <p>Tổng chi tiêu</p>
+                <h2 class="text-gradient">4.500.000đ</h2>
+                <span>Từ tháng 01/2026</span>
+            </div>
+            <div class="spend-chart">
+                <div class="spend-bar-item"><span class="sb-label">Thuê đàn</span><div class="sb-bar"><div class="sb-fill" style="width:55%;background:var(--amber)"></div></div><span class="sb-val">2.500.000đ</span></div>
+                <div class="spend-bar-item"><span class="sb-label">Khóa học</span><div class="sb-bar"><div class="sb-fill" style="width:33%;background:var(--blue)"></div></div><span class="sb-val">1.500.000đ</span></div>
+                <div class="spend-bar-item"><span class="sb-label">Sự kiện</span><div class="sb-bar"><div class="sb-fill" style="width:11%;background:var(--green)"></div></div><span class="sb-val">500.000đ</span></div>
+            </div>
+            <h4 class="spend-history-title">Lịch sử giao dịch</h4>
+            <div class="spend-item"><div class="si-icon rent"><i class="fas fa-guitar"></i></div><div class="si-info"><h4>Thuê Yamaha C40</h4><p>01/03/2026</p></div><span class="si-amount">-2.500.000đ</span></div>
+            <div class="spend-item"><div class="si-icon course"><i class="fas fa-graduation-cap"></i></div><div class="si-info"><h4>Khóa Fingerstyle A-Z</h4><p>15/02/2026</p></div><span class="si-amount">-1.500.000đ</span></div>
+            <div class="spend-item"><div class="si-icon refund"><i class="fas fa-undo"></i></div><div class="si-info"><h4>Hoàn cọc đàn cũ</h4><p>10/02/2026</p></div><span class="si-amount positive">+1.500.000đ</span></div>
+            <div class="spend-item"><div class="si-icon event"><i class="fas fa-calendar-check"></i></div><div class="si-info"><h4>Workshop Fingerstyle</h4><p>01/02/2026</p></div><span class="si-amount">-500.000đ</span></div>
+        </div>
+    </div>
+</div>
+
+<!-- ========== GIỚI THIỆU BẠN BÈ — NEW ========== -->
+<div class="screen" id="screen-referral">
+    <div class="screen-inner">
+        <div class="top-bar"><button class="back-btn" data-back="screen-profile"><i class="fas fa-arrow-left"></i></button><h3>Giới thiệu bạn bè</h3><div class="bar-spacer"></div></div>
+        <div class="referral-content">
+            <div class="ref-hero">
+                <div class="ref-gift"><i class="fas fa-gift"></i></div>
+                <h3>Mời bạn bè, nhận quà!</h3>
+                <p>Giới thiệu 1 bạn đăng ký & thuê đàn → Bạn được <strong class="text-gradient">50.000đ</strong> điểm thưởng</p>
+            </div>
+            <div class="ref-code">
+                <span>Mã giới thiệu của bạn</span>
+                <div class="ref-code-box">
+                    <strong>GCC-GL2026</strong>
+                    <button class="ref-copy" id="btnCopyRef"><i class="fas fa-copy"></i></button>
+                </div>
+            </div>
+            <div class="ref-share">
+                <button class="ref-share-btn"><i class="fab fa-facebook"></i> Facebook</button>
+                <button class="ref-share-btn"><i class="fas fa-comment-dots"></i> Zalo</button>
+                <button class="ref-share-btn"><i class="fas fa-share-alt"></i> Khác</button>
+            </div>
+            <div class="ref-stats">
+                <div class="ref-stat"><div class="ref-num">3</div><div class="ref-label">Đã mời</div></div>
+                <div class="ref-stat"><div class="ref-num">1</div><div class="ref-label">Đã thuê đàn</div></div>
+                <div class="ref-stat"><div class="ref-num text-gradient">50.000đ</div><div class="ref-label">Thưởng nhận</div></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ========== NOTIFICATIONS ========== -->
+<div class="screen" id="screen-notifications">
+    <div class="screen-inner">
+        <div class="top-bar"><button class="back-btn" data-back="screen-home"><i class="fas fa-arrow-left"></i></button><h3>Thông báo</h3><button class="bar-action"><i class="fas fa-check-double"></i></button></div>
+        <div class="notif-content">
+            <div class="notif-item unread"><div class="notif-dot"></div><div class="notif-icon ni-warn"><i class="fas fa-exclamation-triangle"></i></div><div class="notif-body"><h4>Sắp hết hạn thuê!</h4><p>Đàn Yamaha C40 cần trả trước 01/04.</p><span class="notif-time">2 giờ trước</span></div></div>
+            <div class="notif-item unread"><div class="notif-dot"></div><div class="notif-icon ni-event"><i class="fas fa-calendar-check"></i></div><div class="notif-body"><h4>Sự kiện mới!</h4><p>Jam Session Acoustic Night ngày 15/03.</p><span class="notif-time">5 giờ trước</span></div></div>
+            <div class="notif-item"><div class="notif-icon ni-ok"><i class="fas fa-check-circle"></i></div><div class="notif-body"><h4>Check-in thành công</h4><p>The Coffee House - Xuân Thủy.</p><span class="notif-time">Hôm qua</span></div></div>
+            <div class="notif-item"><div class="notif-icon ni-promo"><i class="fas fa-gift"></i></div><div class="notif-body"><h4>Ưu đãi đặc biệt</h4><p>Giảm 20% phí thuê cho thành viên mới.</p><span class="notif-time">2 ngày trước</span></div></div>
+        </div>
+    </div>
+</div>
+
+<!-- ========== PROFILE — FIX: thêm ảnh đại diện upload, mục tiêu, đầu tư, hợp đồng ========== -->
+<div class="screen" id="screen-profile">
+    <div class="screen-inner">
+        <div class="top-bar"><div class="bar-spacer"></div><h3>Cá nhân</h3><button class="bar-action"><i class="fas fa-cog"></i></button></div>
+        <div class="profile-content">
+            <div class="profile-hero">
+                <div class="ph-bg"></div>
+                <div class="ph-avatar" id="profileAvatar">
+                    <div class="ph-avatar-ring"></div>
+                    <span>GL</span>
+                    <div class="ph-upload" id="btnUploadAvatar"><i class="fas fa-camera"></i></div>
+                </div>
+                <h2>Guitar Lover</h2>
+                <!-- FIX: giới thiệu bản thân -->
+                <p class="ph-bio" id="profileBio">Yêu guitar, yêu cà phê ☕🎸</p>
+                <button class="ph-edit-bio" id="btnEditBio"><i class="fas fa-pen"></i> Chỉnh sửa</button>
+                <div class="ph-level"><span class="ph-badge">🌱 Beginner Explorer</span></div>
+                <div class="ph-ref"><span>Mã giới thiệu:</span><strong>GCC-GL2026</strong><button class="ph-copy"><i class="fas fa-copy"></i></button></div>
+            </div>
+            <div class="profile-stats">
+                <div class="ps-item"><div class="ps-num">12</div><div class="ps-label">Check-in</div></div>
+                <div class="ps-item"><div class="ps-num">3</div><div class="ps-label">Mượn</div></div>
+                <div class="ps-item"><div class="ps-num">1</div><div class="ps-label">Thuê</div></div>
+                <div class="ps-item"><div class="ps-num">85</div><div class="ps-label">Điểm</div></div>
+            </div>
+            <div class="profile-menu">
+                <div class="pm-item" data-screen="screen-my-rentals"><div class="pm-icon" style="--pm-color:#f59e0b"><i class="fas fa-guitar"></i></div><span>Đàn của tôi</span><i class="fas fa-chevron-right pm-arrow"></i></div>
+                <div class="pm-item"><div class="pm-icon" style="--pm-color:#8b5cf6"><i class="fas fa-history"></i></div><span>Lịch sử check-in</span><i class="fas fa-chevron-right pm-arrow"></i></div>
+                <div class="pm-item" data-screen="screen-courses"><div class="pm-icon" style="--pm-color:#3b82f6"><i class="fas fa-graduation-cap"></i></div><span>Khóa học</span><i class="fas fa-chevron-right pm-arrow"></i></div>
+                <div class="pm-item" data-screen="screen-goals"><div class="pm-icon" style="--pm-color:#10b981"><i class="fas fa-bullseye"></i></div><span>Mục tiêu của tôi</span><i class="fas fa-chevron-right pm-arrow"></i></div>
+                <div class="pm-item" data-screen="screen-spending"><div class="pm-icon" style="--pm-color:#f97316"><i class="fas fa-chart-pie"></i></div><span>Đầu tư cho bản thân</span><i class="fas fa-chevron-right pm-arrow"></i></div>
+                <div class="pm-item" data-screen="screen-referral"><div class="pm-icon" style="--pm-color:#ec4899"><i class="fas fa-user-plus"></i></div><span>Giới thiệu bạn bè</span><i class="fas fa-chevron-right pm-arrow"></i></div>
+                <div class="pm-item"><div class="pm-icon" style="--pm-color:#6366f1"><i class="fas fa-file-contract"></i></div><span>Hợp đồng thuê đàn</span><i class="fas fa-chevron-right pm-arrow"></i></div>
+                <div class="pm-item"><div class="pm-icon" style="--pm-color:#14b8a6"><i class="fas fa-trophy"></i></div><span>Điểm cống hiến</span><i class="fas fa-chevron-right pm-arrow"></i></div>
+                <div class="pm-item"><div class="pm-icon" style="--pm-color:#64748b"><i class="fas fa-headset"></i></div><span>Hỗ trợ</span><i class="fas fa-chevron-right pm-arrow"></i></div>
+                <div class="pm-item pm-logout" id="btnLogout"><div class="pm-icon" style="--pm-color:#ef4444"><i class="fas fa-sign-out-alt"></i></div><span>Đăng xuất</span><i class="fas fa-chevron-right pm-arrow"></i></div>
+            </div>
+        </div>
+    </div>
+    <nav class="bottom-nav">
+        <div class="nav-item" data-screen="screen-home"><div class="nav-icon"><i class="fas fa-home"></i></div><span>Trang chủ</span><div class="nav-indicator"></div></div>
+        <div class="nav-item" data-screen="screen-clubs"><div class="nav-icon"><i class="fas fa-compass"></i></div><span>Khám phá</span><div class="nav-indicator"></div></div>
+        <div class="nav-item nav-center" data-screen="screen-checkin"><div class="nav-fab"><div class="nav-fab-bg"></div><i class="fas fa-qrcode"></i></div><span>Scan</span></div>
+        <div class="nav-item" data-screen="screen-rental"><div class="nav-icon"><i class="fas fa-guitar"></i></div><span>Thuê đàn</span><div class="nav-indicator"></div></div>
+        <div class="nav-item active" data-screen="screen-profile"><div class="nav-icon"><i class="fas fa-user"></i></div><span>Cá nhân</span><div class="nav-indicator"></div></div>
+    </nav>
+</div>
+
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
